@@ -2,6 +2,14 @@
 
 Real **1993 John Romero DOOM E1M1 (Hangar)** running natively in **full 360° free-roam** on an unmodified **1985 NES (Ricoh 2A03 6502 + 2C02 PPU + 2 KB RAM)** with a **stock 1990 Nintendo MMC5 (Mapper 5)** cartridge (`1 MB PRG + 1 MB CHR + 8 KB WRAM + 1 KB ExRAM`) — **zero Raspberry Pi, ARM, or FPGA coprocessor cheats**.
 
+## Repository Branches (v10 -> v12 Evolution)
+
+| Branch | Version | ROM Size | Architecture Highlights |
+| :--- | :--- | :--- | :--- |
+| **`main`** / **`v12`** | **DOOM NES v12.1** | `2 MB` MMC5 | **Full 668-position Free-Roam E1M1 Slice Engine**, Zombiemen + Imps, fixed Curved Armor Staircase, authentic `STBAR` HUD, v1 E1M1 music |
+| **[`v11`](../../tree/v11)** | **DOOM NES v11** | R&D Prototype | 32-unit E1M1 walkable grid & stair/door flood-fill prototype bridging v10 -> v12 |
+| **[`v10`](../../tree/v10)** | **DOOM NES v10** | `1.5 MB` MMC5 | 17-node 360° E1M1 panoramas, 12 FPS streamed walking, rising 3D doors, exploding barrels, WAD DPCM SFX |
+
 ## Key Features (v12.1)
 - **Full 668-Position Free-Roam E1M1 Hangar:** Walk freely across the entire level — Hangar Blue Carpet, up the curved **West Armor Staircase into the Green Armor Room**, Computer Room, outdoor `SKY1` Courtyard, Zig-Zag Nukage Bridge, and Exit Antechamber (`668/668` cells connected).
 - **MMC5 Slice-Codec Engine (48,384 Unique BG Tiles):** 3-zone scanline-split CHR (`$5130` HBlank switches) + 9,990 GPU-clustered vertical slices + per-column hardware Z-buffering for 3D sprite occlusion.
