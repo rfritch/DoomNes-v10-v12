@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+*.wad
+*.WAD
+*.wav
+out/run_*/
+build/
+build_clean/
+build_test/
